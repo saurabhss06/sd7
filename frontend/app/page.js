@@ -204,7 +204,6 @@ export default function Home() {
                   <p className="text-muted-foreground mb-4 italic">"{testimonial.text}"</p>
                   <div className="border-t pt-4">
                     <p className="font-semibold font-heading">{testimonial.name}</p>
-                    <p className="text-sm text-muted-foreground">{testimonial.company}</p>
                   </div>
                 </CardContent>
               </Card>
