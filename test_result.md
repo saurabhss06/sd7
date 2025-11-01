@@ -171,3 +171,5 @@ test_plan:
 agent_communication:
   - agent: "main"
     message: "Project successfully imported from GitHub and preview is now available at https://project-sd6.preview.emergentagent.com. The site is a professional web design services platform with multiple pages (Home, About, Services, Packages, Portfolio, Contact). Both frontend (Next.js) and backend (FastAPI) services are running successfully."
+  - agent: "main"
+    message: "Added 'Google Maps Integration' feature to the Platinum package in the Packages page. The feature has been added in all three language translations (English, Hindi, and Marathi). The Platinum package now displays 11 features including the new Google Maps Integration."
