@@ -148,7 +148,7 @@ const translations = {
     },
     testimonials: {
       t1: {
-        name: 'Rajesh Kumar',
+        name: 'Rajesh Patil',
         company: 'TechStart Solutions',
         text: 'Shreeja Digital transformed our outdated website into a modern, user-friendly platform. Our online inquiries increased by 200%!'
       },
@@ -158,7 +158,7 @@ const translations = {
         text: 'The e-commerce solution they built for us was exactly what we needed. Sales have doubled in just 3 months!'
       },
       t3: {
-        name: 'Amit Patel',
+        name: 'Amit Kanetkar',
         company: 'GreenLeaf Organics',
         text: 'Professional team, excellent communication, and outstanding results. Highly recommend their services!'
       }
