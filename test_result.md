@@ -175,3 +175,7 @@ agent_communication:
     message: "Added 'Google Maps Integration' feature to the Platinum package in the Packages page. The feature has been added in all three language translations (English, Hindi, and Marathi). The Platinum package now displays 11 features including the new Google Maps Integration."
   - agent: "main"
     message: "Removed company names from the 'What Our Clients Say' testimonials section on the home page. Now testimonials only display the person's name without their company affiliation. Updated testimonials show: Rajesh Kumar, Priya Sharma, and Amit Patel (without company names)."
+  - agent: "main"
+    message: "Removed 'Database Solutions' and 'Cloud Integration' from the footer services list. Footer now displays 6 services instead of 8: Professional Web Design, Web App Development, E-Commerce Solutions, Digital Transformation, Responsive Development, and Security & Maintenance."
+  - agent: "main"
+    message: "Updated testimonial names: Changed 'Rajesh Kumar' to 'Rajesh Patil' and 'Amit Patel' to 'Amit Kanetkar' in all three language translations (English, Hindi, and Marathi). Priya Sharma remained unchanged."
