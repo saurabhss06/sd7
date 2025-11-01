@@ -56,7 +56,6 @@ export default function Home() {
   const stats = [
     { number: "100+", label: t('home.projectsCompleted') },
     { number: "50+", label: t('home.happyClients') },
-    { number: "5+", label: t('home.yearsExperience') },
     { number: "24/7", label: t('home.supportAvailable') }
   ];
 
