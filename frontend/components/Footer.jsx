@@ -66,8 +66,6 @@ const Footer = () => {
               <li className="text-sm hover:text-secondary transition-colors duration-300 hover:translate-x-1 block">{t('services.ecommerce')}</li>
               <li className="text-sm hover:text-secondary transition-colors duration-300 hover:translate-x-1 block">{t('services.digitalTransform')}</li>
               <li className="text-sm hover:text-secondary transition-colors duration-300 hover:translate-x-1 block">{t('services.responsive')}</li>
-              <li className="text-sm hover:text-secondary transition-colors duration-300 hover:translate-x-1 block">{t('services.database')}</li>
-              <li className="text-sm hover:text-secondary transition-colors duration-300 hover:translate-x-1 block">{t('services.cloud')}</li>
               <li className="text-sm hover:text-secondary transition-colors duration-300 hover:translate-x-1 block">{t('services.security')}</li>
             </ul>
           </div>
