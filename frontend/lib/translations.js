@@ -422,6 +422,7 @@ const translations = {
       platinumFeature8: 'मेल इंटीग्रेशन (पेशेवर डिज़ाइन शामिल)',
       platinumFeature9: 'सोशल मीडिया इंटीग्रेशन',
       platinumFeature10: 'संपर्क फॉर्म इंटीग्रेशन',
+      platinumFeature11: 'गूगल मैप्स इंटीग्रेशन',
       customSolutionTitle: 'कस्टम समाधान चाहिए?',
       customSolutionDesc: 'विशिष्ट आवश्यकताएं हैं? हम आपकी अनूठी व्यावसायिक जरूरतों के अनुरूप एक कस्टम पैकेज बना सकते हैं।',
       contactUs: 'संपर्क करें',
